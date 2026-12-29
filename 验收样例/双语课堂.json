@@ -1,0 +1,104 @@
+{
+  "title": "精拾双语课堂测试",
+  "context": "学习通、签到、语音识别、解码",
+  "names": "张昊, Hao",
+  "custom": "提醒我作业什么时候交",
+  "utterances": [
+    {
+      "start": 0.12,
+      "end": 2.149,
+      "text": "上周很多人忘了签到。"
+    },
+    {
+      "start": 2.894,
+      "end": 5.707,
+      "text": "同学们现在打开学习通签到。"
+    },
+    {
+      "start": 6.453,
+      "end": 8.528,
+      "text": "请大家抓紧时间签到。"
+    },
+    {
+      "start": 9.283,
+      "end": 11.12,
+      "text": "签到码是七三一九。"
+    },
+    {
+      "start": 11.863,
+      "end": 13.198,
+      "text": "请张浩同学。"
+    },
+    {
+      "start": 13.823,
+      "end": 14.673,
+      "text": "回答一下。"
+    },
+    {
+      "start": 15.408,
+      "end": 17.789,
+      "text": "This example shows the decoding process."
+    },
+    {
+      "start": 18.529,
+      "end": 20.148,
+      "text": "This will be on the final exam."
+    },
+    {
+      "start": 20.879,
+      "end": 22.218,
+      "text": "Can you hear me at the back?"
+    },
+    {
+      "start": 22.95,
+      "end": 24.475,
+      "text": "We now compute the likelihood."
+    },
+    {
+      "start": 25.202,
+      "end": 26.159,
+      "text": "Next question."
+    },
+    {
+      "start": 26.887,
+      "end": 29.588,
+      "text": "Please submit your lab report by ten on Friday."
+    }
+  ],
+  "events": [
+    {
+      "cue": 2.149,
+      "label": "签到",
+      "behavior": "mark"
+    },
+    {
+      "cue": 5.707,
+      "label": "签到",
+      "behavior": "alert"
+    },
+    {
+      "cue": 11.12,
+      "label": "签到",
+      "behavior": "update"
+    },
+    {
+      "cue": 14.673,
+      "label": "点名回答",
+      "behavior": "alert",
+      "start": 11.863,
+      "end": 14.673
+    },
+    {
+      "cue": 20.148,
+      "label": "考试重点",
+      "behavior": "alert",
+      "start": 15.408,
+      "end": 24.475
+    },
+    {
+      "cue": 29.588,
+      "label": "提交期限",
+      "behavior": "alert"
+    }
+  ]
+}

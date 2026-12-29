@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "model": "SenseVoice",
+  "acoustic": true,
+  "events": [
+    [
+      "签到",
+      ""
+    ],
+    [
+      "签到",
+      "7319"
+    ],
+    [
+      "点名回答",
+      ""
+    ],
+    [
+      "考试重点",
+      ""
+    ],
+    [
+      "提交期限",
+      ""
+    ]
+  ],
+  "av": "19.0.2",
+  "capture": "0.2.12.9",
+  "duration": 32.2083125,
+  "text": [
+    "上周很多人忘了签到",
+    "同学们现在打开学习通签到",
+    "请大家抓紧时间签到",
+    "签到码是7319",
+    "请张昊同学",
+    "回答一下",
+    "This example shows the decoding process",
+    "This will be on the final exam",
+    "Can you hear me at the back",
+    "We now compute the likelihood",
+    "Next question",
+    "Please submit your lab report by 10 on Friday"
+  ],
+  "exports": [
+    0,
+    5,
+    6
+  ],
+  "notes": true,
+  "missing": [],
+  "subtitles": true,
+  "review": {
+    "rows": 12,
+    "events": 5,
+    "shared_audio": true,
+    "summary_isolated": true
+  },
+  "demo": "精拾 2.0.1 · Windows · 双语演示\n5 项提醒均按时触发\n\n回顾上周签到     仅标记\n签到     0.91 秒 · 达标\n签到码 7319     0.69 秒 · 达标\n点名回答     0.65 秒 · 达标\n考试重点     0.74 秒 · 达标\n提交期限     0.82 秒 · 达标\n多余提醒     0 次\n\n按演示标注到实际绘制弹窗的时间计，扣除暂停时间。\n签到、扫码和点名以 2 秒为目标，其他提醒以 5 秒为目标。\n实际录课会受音质、设备性能和系统负载影响。"
+}

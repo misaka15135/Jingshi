@@ -1,0 +1,3 @@
+f43e518464f4c5788f1cd1d5bc79a7f853b662f70adfedf2a6c2f41d81a6e32d  Windows/精拾-Windows-x64-2.0.1.zip
+fc58815fef88bb49087388d783c141061d9580a6f213c8972fd13eb6634e22f0  Apple/精拾-Apple-M4-2.0.1.zip
+6d31d400c1e0d3a7ae2ff952ddd4705b24680bac4cf307c81871caa0fda625e2  Android/精拾-Android-2.0.1.apk

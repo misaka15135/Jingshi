@@ -1,0 +1,826 @@
+{
+  "version": "2.0.1",
+  "description": "录课复测。仅保存标注位置、标签、计时、字词编辑数和片段边界。",
+  "windows_live": {
+    "speech": {
+      "seconds": 40.7,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "扫码",
+          "cue_s": 13.95,
+          "delay_s": 1.488,
+          "start_s": 11.45,
+          "end_s": 35.8
+        }
+      ]
+    },
+    "politics": {
+      "seconds": 21.0,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "签到",
+          "cue_s": 12.26,
+          "delay_s": 1.608,
+          "start_s": 10.42,
+          "end_s": 13.67
+        }
+      ]
+    },
+    "mix1": {
+      "seconds": 25.019,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "签到",
+          "cue_s": 10.55,
+          "delay_s": 1.474,
+          "start_s": 7.55,
+          "end_s": 12.3
+        }
+      ]
+    },
+    "mix2": {
+      "seconds": 17.339,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 7,
+      "units": 82
+    },
+    "mix3": {
+      "seconds": 31.739,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 5,
+      "units": 146
+    },
+    "mix4": {
+      "seconds": 20.999,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 20,
+      "units": 84
+    },
+    "mix5": {
+      "seconds": 23.969,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0
+    },
+    "mix6": {
+      "seconds": 21.619,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 40,
+      "units": 103
+    }
+  },
+  "windows_import": {
+    "speech": {
+      "seconds": 40.7,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "扫码",
+          "cue_s": 13.95,
+          "delay_s": null,
+          "start_s": 11.4,
+          "end_s": 29.73
+        }
+      ]
+    },
+    "politics": {
+      "seconds": 21.0,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "签到",
+          "cue_s": 12.26,
+          "delay_s": null,
+          "start_s": 6.16,
+          "end_s": 13.67
+        }
+      ]
+    },
+    "mix1": {
+      "seconds": 25.019,
+      "matched": 1,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "events": [
+        {
+          "label": "签到",
+          "cue_s": 10.55,
+          "delay_s": null,
+          "start_s": 7.58,
+          "end_s": 12.45
+        }
+      ]
+    },
+    "mix2": {
+      "seconds": 17.339,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 9,
+      "units": 82
+    },
+    "mix3": {
+      "seconds": 31.739,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 8,
+      "units": 146
+    },
+    "mix4": {
+      "seconds": 20.999,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 14,
+      "units": 84
+    },
+    "mix5": {
+      "seconds": 23.969,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0
+    },
+    "mix6": {
+      "seconds": 21.619,
+      "matched": 0,
+      "missed": 0,
+      "extra": 0,
+      "late": 0,
+      "edits": 39,
+      "units": 103
+    }
+  },
+  "android_live": {
+    "speech": {
+      "actions": [
+        {
+          "label": "扫码",
+          "card_ms": 15647,
+          "latency_ms": 1697
+        }
+      ],
+      "clips": [
+        {
+          "label": "扫码",
+          "cue_ms": 14090,
+          "start_ms": 11710,
+          "end_ms": 31450,
+          "silent": false
+        }
+      ]
+    },
+    "politics": {
+      "actions": [
+        {
+          "label": "签到",
+          "card_ms": 14107,
+          "latency_ms": 1847
+        }
+      ],
+      "clips": [
+        {
+          "label": "原理与结论",
+          "cue_ms": 11080,
+          "start_ms": 7410,
+          "end_ms": 11350,
+          "silent": true
+        },
+        {
+          "label": "签到",
+          "cue_ms": 12180,
+          "start_ms": 10340,
+          "end_ms": 15180,
+          "silent": false
+        }
+      ]
+    },
+    "mix1": {
+      "actions": [
+        {
+          "label": "签到",
+          "card_ms": 12204,
+          "latency_ms": 1654
+        }
+      ],
+      "clips": [
+        {
+          "label": "疑似签到",
+          "cue_ms": 10970,
+          "start_ms": 7610,
+          "end_ms": 13970,
+          "silent": false
+        }
+      ]
+    },
+    "mix2": {
+      "clips": [
+        {
+          "label": "例题与类比",
+          "cue_ms": 4010,
+          "start_ms": 3750,
+          "end_ms": 17338,
+          "silent": true
+        }
+      ],
+      "edits": 24,
+      "units": 82,
+      "english_edits": 13,
+      "english_words": 20
+    },
+    "mix3": {
+      "clips": [
+        {
+          "label": "原理与结论",
+          "cue_ms": 11170,
+          "start_ms": 10850,
+          "end_ms": 13250,
+          "silent": true
+        },
+        {
+          "label": "例题与类比",
+          "cue_ms": 15750,
+          "start_ms": 14330,
+          "end_ms": 30710,
+          "silent": true
+        }
+      ],
+      "edits": 34,
+      "units": 146,
+      "english_edits": 9,
+      "english_words": 10
+    },
+    "mix4": {
+      "clips": [
+        {
+          "label": "推导步骤",
+          "cue_ms": 11460,
+          "start_ms": 8440,
+          "end_ms": 20998,
+          "silent": true
+        }
+      ],
+      "edits": 28,
+      "units": 84,
+      "english_edits": 2,
+      "english_words": 2
+    },
+    "mix5": {
+      "clips": []
+    },
+    "mix6": {
+      "clips": [],
+      "edits": 50,
+      "units": 103,
+      "english_edits": 7,
+      "english_words": 8
+    }
+  },
+  "android_import": {
+    "speech": {
+      "clips": [
+        {
+          "label": "扫码",
+          "cue_ms": 14350,
+          "start_ms": 11550,
+          "end_ms": 31730,
+          "silent": false
+        }
+      ]
+    },
+    "politics": {
+      "clips": [
+        {
+          "label": "签到",
+          "cue_ms": 12170,
+          "start_ms": 6310,
+          "end_ms": 15170,
+          "silent": false
+        }
+      ]
+    },
+    "mix1": {
+      "clips": [
+        {
+          "label": "疑似签到",
+          "cue_ms": 10950,
+          "start_ms": 7730,
+          "end_ms": 13950,
+          "silent": false
+        }
+      ]
+    },
+    "mix2": {
+      "clips": [
+        {
+          "label": "例题与类比",
+          "cue_ms": 4020,
+          "start_ms": 3700,
+          "end_ms": 17338,
+          "silent": true
+        }
+      ],
+      "edits": 9,
+      "units": 82,
+      "english_edits": 5,
+      "english_words": 20
+    },
+    "mix3": {
+      "clips": [
+        {
+          "label": "原理与结论",
+          "cue_ms": 11170,
+          "start_ms": 10850,
+          "end_ms": 13210,
+          "silent": true
+        },
+        {
+          "label": "例题与类比",
+          "cue_ms": 15730,
+          "start_ms": 14270,
+          "end_ms": 30718,
+          "silent": true
+        }
+      ],
+      "edits": 8,
+      "units": 146,
+      "english_edits": 0,
+      "english_words": 10
+    },
+    "mix4": {
+      "clips": [
+        {
+          "label": "推导步骤",
+          "cue_ms": 11460,
+          "start_ms": 9040,
+          "end_ms": 17550,
+          "silent": true
+        },
+        {
+          "label": "例题与类比",
+          "cue_ms": 18538,
+          "start_ms": 17498,
+          "end_ms": 20998,
+          "silent": true
+        }
+      ],
+      "edits": 12,
+      "units": 84,
+      "english_edits": 0,
+      "english_words": 2
+    },
+    "mix5": {
+      "clips": []
+    },
+    "mix6": {
+      "clips": [],
+      "edits": 37,
+      "units": 103,
+      "english_edits": 6,
+      "english_words": 8
+    }
+  },
+  "android_previous_live": {
+    "speech": {
+      "actions": [
+        {
+          "label": "扫码",
+          "card_ms": 15832,
+          "latency_ms": 1882
+        }
+      ],
+      "clips": [
+        {
+          "label": "扫码",
+          "cue_ms": 14090,
+          "start_ms": 11710,
+          "end_ms": 31450,
+          "silent": false
+        }
+      ]
+    },
+    "politics": {
+      "actions": [
+        {
+          "label": "签到",
+          "card_ms": 13907,
+          "latency_ms": 1647
+        }
+      ],
+      "clips": [
+        {
+          "label": "签到",
+          "cue_ms": 12180,
+          "start_ms": 10340,
+          "end_ms": 15180,
+          "silent": false
+        }
+      ]
+    },
+    "mix1": {
+      "actions": [
+        {
+          "label": "签到",
+          "card_ms": 12222,
+          "latency_ms": 1672
+        }
+      ],
+      "clips": [
+        {
+          "label": "疑似签到",
+          "cue_ms": 10970,
+          "start_ms": 7610,
+          "end_ms": 13970,
+          "silent": false
+        }
+      ]
+    },
+    "mix2": {
+      "clips": [
+        {
+          "label": "例题与类比",
+          "cue_ms": 4930,
+          "start_ms": 2650,
+          "end_ms": 17338,
+          "silent": true
+        }
+      ],
+      "edits": 24,
+      "units": 82,
+      "english_edits": 13,
+      "english_words": 20
+    },
+    "mix3": {
+      "clips": [
+        {
+          "label": "原理推导",
+          "cue_ms": 11590,
+          "start_ms": 9750,
+          "end_ms": 13250,
+          "silent": true
+        },
+        {
+          "label": "例题与类比",
+          "cue_ms": 17210,
+          "start_ms": 13230,
+          "end_ms": 30710,
+          "silent": true
+        }
+      ],
+      "edits": 34,
+      "units": 146,
+      "english_edits": 9,
+      "english_words": 10
+    },
+    "mix4": {
+      "clips": [],
+      "edits": 28,
+      "units": 84,
+      "english_edits": 2,
+      "english_words": 2
+    },
+    "mix5": {
+      "clips": []
+    },
+    "mix6": {
+      "clips": [],
+      "edits": 50,
+      "units": 103,
+      "english_edits": 7,
+      "english_words": 8
+    }
+  },
+  "android_previous_refined": {
+    "speech": {},
+    "politics": {},
+    "mix1": {},
+    "mix2": {
+      "edits": 9,
+      "units": 82,
+      "english_edits": 5,
+      "english_words": 20
+    },
+    "mix3": {
+      "edits": 8,
+      "units": 146,
+      "english_edits": 0,
+      "english_words": 10
+    },
+    "mix4": {
+      "edits": 12,
+      "units": 84,
+      "english_edits": 0,
+      "english_words": 2
+    },
+    "mix5": {},
+    "mix6": {
+      "edits": 37,
+      "units": 103,
+      "english_edits": 6,
+      "english_words": 8
+    }
+  },
+  "android_previous_import": {
+    "speech": {
+      "clips": [
+        {
+          "label": "扫码",
+          "cue_ms": 14350,
+          "start_ms": 11550,
+          "end_ms": 31730,
+          "silent": false
+        }
+      ]
+    },
+    "politics": {
+      "clips": [
+        {
+          "label": "签到",
+          "cue_ms": 12170,
+          "start_ms": 6310,
+          "end_ms": 15170,
+          "silent": false
+        }
+      ]
+    },
+    "mix1": {
+      "clips": [
+        {
+          "label": "疑似签到",
+          "cue_ms": 10950,
+          "start_ms": 7730,
+          "end_ms": 13950,
+          "silent": false
+        }
+      ]
+    },
+    "mix2": {
+      "clips": [
+        {
+          "label": "例题与类比",
+          "cue_ms": 5040,
+          "start_ms": 2600,
+          "end_ms": 17338,
+          "silent": true
+        }
+      ],
+      "edits": 9,
+      "units": 82,
+      "english_edits": 5,
+      "english_words": 20
+    },
+    "mix3": {
+      "clips": [
+        {
+          "label": "原理推导",
+          "cue_ms": 11590,
+          "start_ms": 9750,
+          "end_ms": 13210,
+          "silent": true
+        },
+        {
+          "label": "例题与类比",
+          "cue_ms": 17190,
+          "start_ms": 13170,
+          "end_ms": 30718,
+          "silent": true
+        }
+      ],
+      "edits": 8,
+      "units": 146,
+      "english_edits": 0,
+      "english_words": 10
+    },
+    "mix4": {
+      "clips": [
+        {
+          "label": "例题与类比",
+          "cue_ms": 20998,
+          "start_ms": 16398,
+          "end_ms": 20998,
+          "silent": true
+        }
+      ],
+      "edits": 12,
+      "units": 84,
+      "english_edits": 0,
+      "english_words": 2
+    },
+    "mix5": {
+      "clips": []
+    },
+    "mix6": {
+      "clips": [],
+      "edits": 37,
+      "units": 103,
+      "english_edits": 6,
+      "english_words": 8
+    }
+  },
+  "android_previous_refined_equals_import": 8,
+  "windows_lecture": {
+    "ctc_quick": [
+      {
+        "label": "例题与类比",
+        "ref": 5,
+        "at": 4.74,
+        "start": 0.28,
+        "end": 19.83
+      },
+      {
+        "label": "概念解释",
+        "ref": 22,
+        "at": 20.79,
+        "start": 20.17,
+        "end": 39.01
+      },
+      {
+        "label": "例题与类比",
+        "ref": 43,
+        "at": 40.95,
+        "start": 40.35,
+        "end": 63.399
+      }
+    ],
+    "ctc_simulate": [
+      {
+        "label": "例题与类比",
+        "ref": 5,
+        "at": 4.74,
+        "start": 0.28,
+        "end": 19.8
+      },
+      {
+        "label": "概念解释",
+        "ref": 22,
+        "at": 20.76,
+        "start": 20.14,
+        "end": 39.06
+      },
+      {
+        "label": "例题与类比",
+        "ref": 43,
+        "at": 40.92,
+        "start": 39.64,
+        "end": 63.399
+      }
+    ],
+    "whisper_quick": [
+      {
+        "label": "概念解释",
+        "ref": 38,
+        "at": 38.77,
+        "start": 34.01,
+        "end": 60.2
+      },
+      {
+        "label": "分项讲解",
+        "ref": 60,
+        "at": 61.15,
+        "start": 60.23,
+        "end": 76.47
+      },
+      {
+        "label": "分项讲解",
+        "ref": 79.5,
+        "at": 77.99,
+        "start": 77.31,
+        "end": 85.629
+      },
+      {
+        "label": "分项讲解",
+        "ref": 91,
+        "at": 91.089,
+        "start": 86.089,
+        "end": 94.509
+      }
+    ],
+    "whisper_simulate": [
+      {
+        "label": "概念解释",
+        "ref": 38,
+        "at": 38.76,
+        "start": 38.38,
+        "end": 57.6
+      },
+      {
+        "label": "分项讲解",
+        "ref": 60,
+        "at": 61.14,
+        "start": 57.7,
+        "end": 75.9
+      },
+      {
+        "label": "分项讲解",
+        "ref": 79.5,
+        "at": 78.0,
+        "start": 77.38,
+        "end": 90.0
+      },
+      {
+        "label": "分项讲解",
+        "ref": 91,
+        "at": 91.08,
+        "start": 90.4,
+        "end": 94.509
+      }
+    ]
+  },
+  "android_loopback": [
+    {
+      "label": "签到",
+      "code": "",
+      "cue_ms": 5707,
+      "recorded_cue_ms": 20523.0,
+      "corr": 1.0,
+      "card_ms": 21698,
+      "delay_ms": 1175
+    },
+    {
+      "label": "签到",
+      "code": "7319",
+      "cue_ms": 11120,
+      "recorded_cue_ms": 25936.0,
+      "corr": 1.0,
+      "card_ms": 27186,
+      "delay_ms": 1250
+    },
+    {
+      "label": "疑似点名回答",
+      "code": "",
+      "cue_ms": 14673,
+      "recorded_cue_ms": 29489.0,
+      "corr": 1.0,
+      "card_ms": 30865,
+      "delay_ms": 1376
+    },
+    {
+      "label": "疑似考试重点",
+      "code": "",
+      "cue_ms": 20148,
+      "recorded_cue_ms": 34964.0,
+      "corr": 1.0,
+      "card_ms": 36166,
+      "delay_ms": 1202
+    },
+    {
+      "label": "提交期限",
+      "code": "",
+      "cue_ms": 29588,
+      "recorded_cue_ms": 44404.0,
+      "corr": 1.0,
+      "card_ms": 45471,
+      "delay_ms": 1067
+    }
+  ],
+  "android_demo": {
+    "delays_s": [
+      1.32,
+      1.5,
+      1.15,
+      1.22,
+      0.71
+    ],
+    "timely": 5,
+    "expected": 5,
+    "past_mark": true,
+    "extra": 0
+  },
+  "windows_demo": "精拾 2.0.1 · Windows · 双语演示\n5 项提醒均按时触发\n\n回顾上周签到     仅标记\n签到     0.91 秒 · 达标\n签到码 7319     0.69 秒 · 达标\n点名回答     0.65 秒 · 达标\n考试重点     0.74 秒 · 达标\n提交期限     0.82 秒 · 达标\n多余提醒     0 次\n\n按演示标注到实际绘制弹窗的时间计，扣除暂停时间。\n签到、扫码和点名以 2 秒为目标，其他提醒以 5 秒为目标。\n实际录课会受音质、设备性能和系统负载影响。"
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>精拾 · 2.0.1 使用指南</title>
+<style>
+:root{--ink:#102f37;--text:#426064;--green:#006e60;--mint:#d5f2e8;--rule:#d5e2df;--paper:#f7f9f6;--hot:#aa432b;--f:Inter,"Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.75 var(--f)}button,a{font:inherit;color:inherit}button{cursor:pointer}a{text-underline-offset:.25em;text-decoration-thickness:1px}a:hover{color:var(--green)}:focus-visible{outline:3px solid #d77746;outline-offset:4px}img{max-width:100%;display:block}
+header,main,footer{width:min(1120px,90vw);margin:auto}header,nav,.logo,.meta,.action,.hero,.grid,.row{display:flex;align-items:center}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule)}nav{gap:26px}nav a{text-decoration:none;font-size:14px}.logo{font-size:24px;letter-spacing:.05em;font-weight:700;gap:11px}.v{font:12px/1.2 var(--f);letter-spacing:.03em;color:var(--green);padding:4px 7px;border:1px solid #b2cebf;border-radius:6px}
+.hero{gap:6%;padding:58px 0 64px}.hero article{flex:1;min-width:0}.eyebrow{color:var(--green);font-size:13px;font-weight:650;letter-spacing:.1em}.eyebrow span{font-family:monospace;letter-spacing:0;font-size:15px}.hero h1{font-size:clamp(36px,4.2vw,58px);letter-spacing:-.045em;line-height:1.26;margin:16px 0}
+p{color:var(--text);margin:0 0 16px}.hero p{max-width:590px}.platforms{display:flex;gap:5px;width:fit-content;padding:4px;border-radius:12px;background:#e4ece8;margin:28px 0 20px}.platforms button{background:none;border:0;padding:8px 16px;font-size:15px;line-height:1.5;font-weight:600;border-radius:8px}.platforms button[aria-pressed=true]{background:white;box-shadow:0 2px 8px #04201916;color:var(--green)}
+.app{font-size:15px;line-height:1.7}.app b{font-size:18px}.app p{margin:8px 0 20px;min-height:51px}.action{gap:18px;flex-wrap:wrap}.primary{padding:12px 22px;line-height:1.6;border-radius:10px;background:var(--green);color:white;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:18px}.primary:hover{background:#054f46;color:white}.subtle{color:var(--text);font-size:13px}
+figure{margin:0}.phone{flex:0 0 34%;display:grid;place-items:center;position:relative}.phone:before{content:"";position:absolute;inset:12% 0 10%;background:#dcebe3;border-radius:44% 44% 12px 12px;z-index:-1}.phone img{border:6px solid #133839;box-shadow:0 20px 38px #143c3630;border-radius:26px;width:234px}.phone figcaption{font-size:12px;letter-spacing:.02em;color:var(--text);margin-top:16px;text-align:center}
+section{padding:52px 0;border-top:1px solid var(--rule);scroll-margin-top:15px}section.hero{border:none}h2{margin:7px 0 24px;font-size:clamp(25px,3vw,35px);line-height:1.4;letter-spacing:-.035em}h3{margin:4px 0 10px;font-size:18px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.steps div{padding-top:14px;border-top:2px solid #9ebfb3}.steps p{font-size:15px}.num{font:600 14px/2 monospace;color:var(--green)}
+.player{background:#113b3b;color:#fbfcfa;border-radius:22px;padding:34px 40px;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;scroll-margin-top:18px}
+.player h2{margin-bottom:12px}.player p{font-size:15px;color:#c2ded6}.player .eyebrow{color:#97d9c6}audio{width:100%;max-width:420px;margin:8px 0}.points button{display:grid;grid-template-columns:58px 1fr auto;align-items:center;text-align:left;width:100%;background:none;border:0;border-top:1px solid #ffffff35;padding:13px 10px;color:inherit;font-size:15px}.points button:first-child{border-top:0}.points button:hover,.points button.on{background:#205752}.points small{color:#a9e6d2;font-size:13px}.points time{font:14px monospace;font-variant-numeric:tabular-nums;color:#9cd7ca}
+#flow{display:grid;grid-template-columns:1fr 1.2fr;gap:6%;align-items:start}#flow img{border:1px solid var(--rule);border-radius:14px}.flowtext p{font-size:15px}#flow details{margin:0;border-top:1px solid var(--rule)}summary{cursor:pointer;list-style:none;padding:13px 0;font-weight:600}summary:after{content:'+';float:right;color:var(--green)}details[open] summary:after{content:'−'}summary::-webkit-details-marker{display:none}details p{margin-bottom:14px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:4%;padding-top:12px}.results article{border-top:2px solid var(--green);padding:16px 0}.results h3{font-size:16px}.results strong{font:600 32px/1.7 var(--f);letter-spacing:-.03em}.results article p{font-size:14px}.help{background:white;border:1px solid var(--rule);border-radius:14px;padding:18px 22px}.help p{margin-bottom:0;font-size:14px}footer{padding:20px 0 46px;border-top:1px solid var(--rule);font-size:13px;color:var(--text);display:flex;gap:18px;flex-wrap:wrap}footer span{margin-right:auto}
+@media(max-width:840px){.hero{gap:20px}.phone{flex:0 0 30%}.phone img{width:205px}.platforms button{padding:8px 11px}.hero h1{font-size:38px}.player{padding:26px;gap:22px}.points button{grid-template-columns:54px 1fr auto;font-size:14px}.steps{gap:15px}#flow{gap:28px;grid-template-columns:1fr}.app p{min-height:0}}
+@media(max-width:700px){nav{gap:14px}nav a{font-size:13px}nav a:first-child,.v{display:none}.hero{padding:36px 0;display:block}.hero h1{font-size:clamp(32px,8vw,40px)}.hero p,body{font-size:15px}.phone{margin-top:32px}.phone img{width:210px}.phone:before{inset:13% 6% 12%}.platforms{width:100%;gap:0}.platforms button{font-size:14px;flex:1;padding:9px 4px}.steps,.player,.results{grid-template-columns:1fr;gap:14px}.player{padding:24px 18px}.player p{font-size:14px}.points button{padding:13px 2px;grid-template-columns:48px 1fr auto}.action{gap:12px}.primary{padding:11px 15px}.steps p{margin-bottom:5px}section{padding:36px 0}.results article{padding:9px 0}footer span{width:100%}}
+@media print{.platforms,a[download],audio,nav{display:none}.app[hidden]{display:block}.phone{max-width:180px}.player{background:white;color:var(--ink);padding:8px}.player p,.player small,.player time{color:var(--ink)}.hero{padding:14px 0}section,#flow,.player{break-inside:avoid}details:not([open])>*{display:block}}
+</style></head>
+<body id="top"><header><div class="logo"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#006e60"/><path d="M7 19v4m5-8v12m5-18v22m5-17v13m5-9v6m5-8v10" stroke="white" stroke-linecap="round" stroke-width="2.5"/><path d="M25 6h6v8l-3-2-3 2z" fill="#a1eed4"/></svg>精拾 <span class="v">2.0.1</span></div>
+<nav><a href="#steps">怎么用</a><a href="#demo">试听演示</a><a href="#report">实测结果</a></nav></header>
+<main>
+<section class="hero"><article>
+<div class="eyebrow">课堂录音　/　中英转写　/　离线提醒</div>
+<h1>专心做手头的事，<br>关键时刻看一眼。</h1>
+<p>课前勾选签到、扫码、点名或考试重点。老师提到时，精拾会把标签和原话放在一起，点一下就能读到前文。</p>
+<div role="group" aria-label="选择设备" class="platforms">
+<button type="button" data-tab="windows" aria-pressed="true">Windows</button><button type="button" data-tab="android" aria-pressed="false">Android</button><button type="button" data-tab="mac" aria-pressed="false">Mac</button><button type="button" data-tab="ios" aria-pressed="false">iPhone</button>
+</div><div aria-live="polite">
+<div class="app" id="windows"><b>Windows x64　·　免安装</b>
+<p>在这台电脑上直接打开「Windows / 精拾」里的精拾.exe。换电脑时完整解压 ZIP，保留同目录下的 _internal。</p>
+<div class="action"><a class="primary" href="Windows/精拾-Windows-x64-2.0.1.zip" download>保存 Windows 版 <span>↓</span></a><a href="Windows/精拾/使用说明.txt">使用说明</a></div></div>
+<div class="app" id="android" hidden><b>Android 7 及以上　·　64 位</b>
+<p>把 APK 传到手机并安装。首次试用不需要录音权限。线上课的系统声音模式需要 Android 10 及以上，部分播放器会禁止采集。</p>
+<div class="action"><a class="primary" href="Android/精拾-Android-2.0.1.apk" download>保存 Android APK <span>↓</span></a><a href="Android/安装说明.txt">安装说明</a></div></div>
+<div class="app" id="mac" hidden><b>Apple 芯片 Mac　·　本机构建</b>
+<p>需要 Xcode。解压后运行「检查环境.command」，再运行「启动Mac.command」。首次构建需联网，Windows 端已完成静态检查。</p>
+<div class="action"><a class="primary" href="Apple/精拾-Apple-M4-2.0.1.zip" download>保存 Apple 工程 <span>↓</span></a><a href="Apple/先读我.txt">构建说明</a></div></div>
+<div class="app" id="ios" hidden><b>iPhone　·　通过 Mac 安装</b>
+<p>解压到 Mac，在本地运行「准备iPhone.command」。需要用自己的 Xcode 团队签名。可用麦克风和导入文件，尚未真机验证。</p>
+<div class="action"><a class="primary" href="Apple/精拾-Apple-M4-2.0.1.zip" download>保存 Apple 工程 <span>↓</span></a><a href="Apple/先读我.txt">签名说明</a></div></div>
+</div></article>
+<figure class="phone"><img src="指南/alert-390.png" alt="精拾提醒示例，签到码 7319 与立即查看上下文按钮"><figcaption>移动端界面示例 · 演示用签到码</figcaption></figure>
+</section>
+<section id="steps"><div class="eyebrow">第一次上课</div><h2>从选音源到回听重点</h2>
+<div class="steps"><div><span class="num">01</span><h3>选声音和课程</h3><p>线上课选电脑或系统声音，线下课选麦克风。中文为主、穿插英文术语时选中文。可关联 PPTX 和补充本节术语。</p></div>
+<div><span class="num">02</span><h3>让提醒跟着原文走</h3><p>勾选关注项，填入姓名或昵称。看到提醒先点「立即查看上下文」，确认后手动关闭。采集与转写会继续。</p></div>
+<div><span class="num">03</span><h3>回听后再整理</h3><p>点时间戳核对原声。中英混讲建议再点「离线精校」。初稿可以随时切回，按需生成总结，导出时可以只带文字。</p></div></div>
+</section>
+<section class="player" id="demo"><article>
+<div class="eyebrow">32 秒双语演示</div><h2>听听哪一句需要提醒</h2><p>点任一时间条目，听对应原句。这里播放的是合成样例。想测自己设备的提醒速度，请在精拾首页点「试用 32 秒」，结束后看「演示报告」。</p>
+<audio controls preload="metadata" id="voice" src="指南/双语课堂.wav">请打开<a href="指南/双语课堂.wav">演示录音</a>。</audio>
+</article><div class="points" aria-label="跳到原声">
+<button data-time="0.00"><time>00:00</time>回顾上周签到<small>只标记</small></button>
+<button data-time="2.55"><time>00:02</time>现在打开学习通<small>签到提醒</small></button>
+<button data-time="9.06"><time>00:09</time>签到码 7319<small>更新原卡</small></button>
+<button data-time="11.64"><time>00:11</time>请同学回答问题<small>点名提醒</small></button>
+<button data-time="18.20"><time>00:18</time>期末考试会涉及<small>考试重点</small></button>
+<button data-time="26.00"><time>00:26</time>周五十点交报告<small>提交期限</small></button>
+</div></section>
+<section id="flow"><div class="flowtext"><div class="eyebrow">使用中</div><h2>常见问题</h2>
+<details open><summary>听不到声音，先查什么？</summary><p>确认发声设备和选择的音源一致。Windows 换耳机后请结束并重开会话。Android 要在录制授权窗口选对来源，若目标应用不开放音频，可改用麦克风或导入有权使用的文件。</p></details>
+<details><summary>怎么减少姓名、数字和术语误写？</summary><p>勾选点名后填常用称呼。把术语放进课件和术语栏，想单独收到提醒的词写在补充关注。低算力下转写窗口会缩短，课后可用精校稿，数字请回听确认。</p></details>
+<details><summary>切到后台后还会提醒吗？</summary><p>Windows 可使用后台按钮或切到其他程序。手机上需要允许通知并保持录音服务运行，请避开强制结束应用。系统静音、省电、专注模式和来电可能影响通知或录音。</p></details>
+<details><summary>录音和总结在哪里？</summary><p>从「历史」打开记录。录音每小时约 115 MB。默认不主动生成总结，点击后才会整理。自动清理周期在设置里修改。单独导出的副本需自行删除。</p></details>
+<details><summary>离线可以做什么？</summary><p>模型已包含在包内。录音、转写、提醒、精校和本地摘录都可离线。Windows 如启用云端语音或文本服务，将向选定服务发送相应音频或文字，请先获得许可。</p></details>
+</div><figure><a href="指南/win201-home.png"><img src="指南/win201-home.png" alt="Windows 新建会话中的音源、主要语言、专业术语和勾选项"></a><figcaption class="subtle">Windows 新建会话 · 点击放大查看</figcaption></figure></section>
+<section id="report"><div class="eyebrow">课堂样本复测</div><h2>一次提醒能有多快？</h2>
+<div class="results"><article><h3>Windows · 3 次实际弹窗</h3><strong>1.47 – 1.61 秒</strong><p>从录课中出现足够的判断线索，到 Qt 第一次绘制弹窗。另 5 段对照课堂没有触发行动提醒。</p></article>
+<article><h3>Android 模拟器 · 3 次应用内提醒</h3><strong>1.65 – 1.85 秒</strong><p>同一组课堂片段的高负载测试，从线索出现计至应用创建提醒。真机负载和通知到达时间需要单独验证。</p></article></div>
+<div class="help"><p>这些是反复使用过的短样本，不能推算整学期的漏报率。连续中英混讲、嘈杂声和同音姓名仍会出错。请在获准录制时使用，并回听核对重要安排。可查看<a href="指南/Android演示报告.png">Android 演示截图</a>、<a href="../docs/Windows离线自检.json">Windows 自检结果</a>和<a href="../docs/里程碑验收.md">完整实测记录</a>。</p></div></section>
+<p>从 GitHub 克隆的源码不含安装包。可前往 <a href="https://github.com/misaka15135/Jingshi/releases/tag/v2.0.1">GitHub Release 下载精拾 2.0.1</a>。</p>
+</main><footer><span>精拾　·　语音识别课程项目　/　2.0.1</span><a href="SHA256SUMS.txt">文件校验值</a><a href="../README.md">项目说明</a><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const tabs=[...document.querySelectorAll('[data-tab]')];
+function select(id){
+ if(!tabs.some(el=>el.dataset.tab===id))return;
+ for(const el of tabs){
+   const current=el.dataset.tab===id;
+   el.setAttribute('aria-pressed',String(current));
+   document.getElementById(el.dataset.tab).hidden=!current;
+ }
+}
+for (const el of tabs) el.addEventListener('click',()=>select(el.dataset.tab));
+if(location.hash.startsWith('#for-'))select(location.hash.slice(5));
+else if(/Android/i.test(navigator.userAgent))select('android');
+else if(/iPhone|iPad/i.test(navigator.userAgent))select('ios');
+else if(/Macintosh/.test(navigator.userAgent))select('mac');
+const voice=document.getElementById('voice');
+const points=[...document.querySelectorAll('[data-time]')];
+function follow(){
+ const i=points.filter(el=>Number(el.dataset.time)<=voice.currentTime+.005).length-1;
+ points.forEach((el,k)=>el.classList.toggle('on',k===i&&!voice.ended));
+}
+for (const p of points) p.addEventListener('click',()=>{
+ voice.currentTime=Number(p.dataset.time);follow();voice.play().catch(()=>voice.focus());
+});
+for(const ev of ['timeupdate','play','ended','seeked'])voice.addEventListener(ev,follow);
+</script></body></html>

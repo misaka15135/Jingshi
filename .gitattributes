@@ -1,0 +1,19 @@
+* text=auto
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.command text eol=lf
+*.sh text eol=lf
+gradlew text eol=lf
+*.onnx binary
+*.f32 binary
+*.dylib binary
+**/onnxruntime.framework/onnxruntime binary
+*.wav binary
+*.mp4 binary
+*.jar binary
+
+# Release hashes require byte-identical model assets after checkout
+clients/assets/** -text
+clients/ASSETS.sha256 text eol=lf
+*.png binary
+*.ico binary
